@@ -1,8 +1,11 @@
+import styles from './Page.module.css';
+
 function Home() {
   return (
-    <main>
-      <h1>Hello world</h1>
-    </main>
+    <div className={styles.page}>
+      <h1 className={styles.title}>Home</h1>
+      <p className={styles.subtitle}>Coming soon.</p>
+    </div>
   );
 }
 
